@@ -1,0 +1,35 @@
+body{
+    margin:0;
+}
+header{
+    background-color: rgb(4, 53, 38);
+    color:white;
+    padding: 10px ;
+    text-align: center;
+     font-weight: bold;
+}
+nav{background-color: rgb(6, 68, 49);
+    padding: 10px;
+    margin-top:2px ;
+
+}
+a{
+    text-decoration: none;
+    padding: 5px;
+    color:white ;
+}
+#pic{
+    text-align: center;
+}
+.box{
+    width: 230px;
+    border: solid 1px;
+    border-radius: 7px;
+    padding: 5px;
+    margin: 5px;
+    
+}
+.depimg{
+    width:100px;
+    border-radius: 10px;
+}
